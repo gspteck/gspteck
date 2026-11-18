@@ -20,12 +20,18 @@ This Privacy Policy applies only to information collected through the Services a
 
 # Our Products
 
-This Privacy Policy applies to the following GSPTeck products and services (and any future services we may offer):
+This Privacy Policy applies to GSPTeck products and services we operate from time to time, including (without limitation):
 
 - CoinDrop
 - IOU
 - CAUN
 - TuneBinder
+- Swappr
+- AutoX (and related sites we operate for that product)
+- gspteck.com and other GSPTeck marketing or product websites
+- Other mobile, desktop, or web applications we publish under GSPTeck
+
+Product-specific notices may supplement this policy; they do not require naming every brand in marketing copy.
 
 ---
 
@@ -42,9 +48,11 @@ Examples may include:
 - Email address
 - Phone number
 - Company or organization name
-- Billing information
+- Billing information and payment-processor metadata (we do not store full card numbers on GSPTeck servers)
+- Payout or rewards details you provide (for example preferred payout method, account identifiers needed to send funds)
+- Tax or residency information you submit when required to process a payout
 - Support requests and communications
-- Messages, uploaded content, attachments, and submissions
+- Messages, uploaded content, attachments, task or job results, and submissions
 - Profile information
 - Survey responses
 - Other information voluntarily submitted through the Services
@@ -128,6 +136,8 @@ We may use collected information for purposes including:
 - Providing, operating, and maintaining the Services
 - Creating and managing accounts
 - Personalizing user experiences
+- Processing purchases, subscriptions, and optional rewards or payouts
+- Verifying completed activity where a Service offers rewards
 - Delivering customer support
 - Communicating updates and notices
 - Sending promotional communications
@@ -139,7 +149,7 @@ We may use collected information for purposes including:
 - Conducting attribution analysis
 - Audience targeting and segmentation
 - Business operations and reporting
-- Compliance with legal obligations
+- Compliance with legal obligations (including records related to payouts where applicable)
 - Research, testing, and experimentation
 - Commercialization and monetization activities permitted by law
 

@@ -15,6 +15,11 @@ app.get('/policy', (req, res) => {
   res.sendFile(path.join(__dirname, "/public/policy.html"));
 });
 
+// Canonical legal text is the markdown files (also available as /policy.md and /terms.md).
+app.get('/terms', (req, res) => {
+  res.redirect(301, '/terms.md');
+});
+
 app.get('/delete-account', (req, res) => {
   res.sendFile(path.join(__dirname, "/public/delete-account.html"));
 });

@@ -1,6 +1,6 @@
 # Terms of Service for GSPTeck Products
 
-_Last Updated: May 13, 2026_
+_Last Updated: October 14, 2026_
 
 These Terms of Service ("Terms") govern access to and use of all applications, websites, APIs, software, digital products, and services operated by GSPTeck ("Company," "we," "our," or "us") (collectively, the "Services").
 
@@ -17,6 +17,17 @@ You must be at least 13 years old to use the Services. By using the Services, yo
 - You will not use the Services for unlawful, fraudulent, or unauthorized purposes
 
 If you are using the Services on behalf of an organization, you represent that you have authority to bind that organization to these Terms.
+
+---
+
+# Nature of the relationship
+
+Unless a separate written employment or contractor agreement expressly says otherwise:
+
+- You access the Services as a **user** (or, for paid business features, as a customer)
+- Use of the Services does **not** create an employment, agency, joint-venture, or partnership relationship with GSPTeck
+- Optional in-app activities, tasks, or rewards do not make you an employee or worker of GSPTeck
+- You are responsible for any taxes or reporting obligations that apply to rewards or payouts you receive in your jurisdiction
 
 ---
 
@@ -154,14 +165,17 @@ Your use of third-party services may be governed by separate agreements.
 
 ---
 
-# Purchases and Payments
+# Purchases, payments, and optional rewards
 
-If the Services include paid features, subscriptions, or purchases:
+If the Services include paid features, subscriptions, purchases, or customer checkout:
 
+- Prices and quotes may change; locked quotes (where offered) expire as stated at checkout
+- Payments are processed by third-party processors (for example Stripe); we do not store full card numbers on GSPTeck servers
 - All payments are final unless otherwise required by law
-- Prices may change at any time
 - Subscriptions may automatically renew unless canceled
 - Taxes may apply depending on jurisdiction
+
+Some Services may offer **optional rewards or payouts** for completed, verified activity you choose to perform in the app. Rewards are discretionary program benefits under these Terms, not wages, unless a separate written agreement states otherwise. We may require identity or payout details before sending funds, adjust or withhold rewards for fraud, abuse, failed verification, or errors, and change or end reward programs with notice in the Service.
 
 GSPTeck reserves the right to suspend access for failed or disputed payments.
 
