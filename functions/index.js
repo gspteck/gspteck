@@ -335,6 +335,7 @@ async function savePublishedPage(slug, html, extra = {}) {
 // Author name always comes from the post's own byline; giosaia bylines map to the
 // Person page, every other byline to the GSPTeck editorial team (Organization).
 const seo = require("./seo-extras");
+const notFoundPage = require("./not-found-page");
 const AUTHOR_PAGES = {
   giosaia: "https://gspteck.com/author/giosaia",
   editorial: "https://gspteck.com/author/gspteck-editorial",
@@ -438,6 +439,15 @@ function withSitemapFooterLink(html, kind) {
   });
 }
 siteIndex.setPostProcess(withSitemapFooterLink);
+
+/** Branded HTML 404 (rule 77): real 404, noindex, post nav, newest posts from the article index. */
+function sendSiteNotFound(res) {
+  return notFoundPage.sendBrandedNotFound(
+    res,
+    { siteName: "GSPTeck", baseUrl: PUBLISHED_BASE_URL, blogPath: BLOG_PATH, blogLabel: "Blog" },
+    () => siteIndex.getIndex()
+  );
+}
 
 // === Shared sitemap helpers (use PUBLISHED_* constants for reuse) ===
 // Served live by publishedSitemapXml / publishedRobotsTxt on each request.
@@ -937,7 +947,7 @@ exports.servePublishedPage = onRequest(
         redirectToPublishedCanonical(res, "/");
         return;
       }
-      seo.sendCachedNotFound(res);
+      await sendSiteNotFound(res);
       return;
     }
 
@@ -958,7 +968,7 @@ exports.servePublishedPage = onRequest(
     try {
       const page = await getPublishedPage(slug);
       if (!page || !page.html) {
-        seo.sendCachedNotFound(res, "Page not found");
+        await sendSiteNotFound(res);
         return;
       }
 
