@@ -419,6 +419,7 @@ const HTML_SITEMAP_LABELS = {
   "/delete-account": "Delete your GSPTeck account and personal data",
   "/author/giosaia": "giosaia: founder of GSPTeck (author page)",
   "/author/gspteck-editorial": "GSPTeck editorial team (author page)",
+  "/small-business-website": "A small business website from GSPTeck",
 };
 function withSitemapFooterLink(html, kind) {
   if (kind === "home") {
@@ -516,6 +517,12 @@ async function getPublishedSitemapEntries() {
       loc: `${PUBLISHED_BASE_URL}/delete-account`,
       lastmod: newestIsoDate(STATIC_LASTMOD["delete-account"]),
       priority: "0.4",
+      changefreq: "monthly",
+    },
+    {
+      loc: `${PUBLISHED_BASE_URL}/small-business-website`,
+      lastmod: newestIsoDate(STATIC_LASTMOD["small-business-website"]),
+      priority: "0.7",
       changefreq: "monthly",
     },
     {

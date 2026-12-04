@@ -35,6 +35,9 @@ const SOURCES = {
   "delete-account": [
     "public/delete-account.html"
   ],
+  "small-business-website": [
+    "public/small-business-website.html"
+  ],
   "sitemap": [
     "functions/html-sitemap.js"
   ]

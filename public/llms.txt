@@ -23,6 +23,7 @@ Website setup is a GSPTeck service: €50 for a single-page site or €200 for a
 ## About this site
 
 - [Home](https://gspteck.com/): studio homepage
+- [Small business website](https://gspteck.com/small-business-website): website setup for a small business, from €50
 - [Who is GSPTeck?](https://gspteck.com/who-is-gspteck-giosaia-apps-official-links): official products and how to check an app is ours
 - [Blog](https://gspteck.com/blog): notes on shipping Flutter and Firebase apps
 - [Privacy Policy](https://gspteck.com/policy): how GSPTeck products handle data
