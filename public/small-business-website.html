@@ -387,6 +387,31 @@
         ]
       }
     </script>
+    <!-- BM Tracking Script -->
+    <script type="text/javascript">
+      (function (e, t, n, r, a, m) {
+        a = t.getElementsByTagName(n)[0];
+        (m = t.createElement(n)).async = !0;
+        m.src = "https://static.bitmediacdn.com/bmEventManager.js?v=" + r;
+        m.onerror = function () {
+          m.remove();
+        };
+        a.parentNode.insertBefore(m, a);
+      })(window, document, "script", new Date().getTime());
+    </script>
+    <!-- /BM Tracking Script -->
+    <script>
+      function bm_report_conversion() {
+        window.BMDataLayer = window.BMDataLayer || [];
+        window.BMDataLayer.push({
+          conversionID: "6b22447d83128c1540eaaf37",
+          eventId: "gspteck-service",
+          event: "conversion",
+          eventValue: "5",
+        });
+        return true;
+      }
+    </script>
   </head>
   <body>
     <header class="site-header">
@@ -508,7 +533,11 @@
           <summary>How to get a website for my small business?</summary>
           <p>
             Write to
-            <a href="mailto:themaker@gspteck.com">themaker@gspteck.com</a>.
+            <a
+              href="mailto:themaker@gspteck.com"
+              onclick="return bm_report_conversion()"
+              >themaker@gspteck.com</a
+            >.
             GSPTeck prepares a private preview of a website for your
             business, you review it, and when you are ready the site is
             put live.
@@ -530,7 +559,11 @@
         <h2 id="contact-heading">Ask about a site</h2>
         <p>
           Email
-          <a href="mailto:themaker@gspteck.com">themaker@gspteck.com</a>
+          <a
+            href="mailto:themaker@gspteck.com"
+            onclick="return bm_report_conversion()"
+            >themaker@gspteck.com</a
+          >
           if you would like a preview or have a question about the service.
         </p>
       </section>
