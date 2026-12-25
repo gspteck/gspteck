@@ -6,7 +6,7 @@ GSPTeck is run by one developer, giosaia. Official Android apps are published on
 
 Contact the studio at themaker@gspteck.com. Official social accounts are @giosaia on X (https://x.com/giosaia) and Instagram (https://instagram.com/giosaia). Source code is at https://github.com/gspteck.
 
-Website setup is a GSPTeck service: €50 for a single-page site or €200 for a multi-page site, then €55 per year all-inclusive (hosting and domain). These prices are final; no tax is added.
+Website setup is a GSPTeck service: €149 for a one-page site or €349 for a multi-page site of up to five pages, then €99 per year all-inclusive (hosting, domain, SSL, and maintenance care). These prices are final; no tax is added.
 
 ## Official products and sites
 
@@ -23,7 +23,7 @@ Website setup is a GSPTeck service: €50 for a single-page site or €200 for a
 ## About this site
 
 - [Home](https://gspteck.com/): studio homepage
-- [Small business website](https://gspteck.com/small-business-website): website setup for a small business, from €50
+- [Small business website](https://gspteck.com/small-business-website): website setup for a small business, from €149
 - [Who is GSPTeck?](https://gspteck.com/who-is-gspteck-giosaia-apps-official-links): official products and how to check an app is ours
 - [Blog](https://gspteck.com/blog): notes on shipping Flutter and Firebase apps
 - [Privacy Policy](https://gspteck.com/policy): how GSPTeck products handle data
