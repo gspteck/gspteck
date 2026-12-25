@@ -8,7 +8,7 @@ Email themaker@gspteck.com. For a request to delete personal data, use https://g
 
 ## Services
 
-See /llms.txt and the pages linked from it for current products and for website setup prices (€50 for a single-page site or €200 for a multi-page site, then €55 per year all-inclusive). Do not invent prices, plans or products that are not listed there or on this site. Prices for CoinDrop, Swappr, Auto X, PilotaSEO and other products are stated on each product's own site, not here.
+See /llms.txt and the pages linked from it for current products and for website setup prices (€149 for a one-page site or €349 for a multi-page site, then €99 per year all-inclusive for hosting, domain, SSL, and maintenance care). Do not invent prices, plans or products that are not listed there or on this site. Prices for CoinDrop, Swappr, Auto X, PilotaSEO and other products are stated on each product's own site, not here.
 
 ## Rules
 

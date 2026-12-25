@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow" />
-    <title>A small business website from GSPTeck — setup from €50, then €55 a year</title>
+    <title>A small business website from GSPTeck — setup from €149, then €99 a year</title>
     <meta
       name="description"
-      content="GSPTeck builds a small business website for you. A single-page site is €50 to set up, a multi-page site is €200, then hosting and the domain are €55 a year, all inclusive."
+      content="GSPTeck builds a small business website for you. A one-page site is €149 to set up, a multi-page site is €349, then hosting, domain, SSL, and care are €99 a year, all inclusive."
     />
     <meta name="author" content="giosaia" />
     <meta name="theme-color" content="#1B1212" />
@@ -19,7 +19,7 @@
     <meta property="og:title" content="A small business website from GSPTeck" />
     <meta
       property="og:description"
-      content="A single-page site is €50 to set up, a multi-page site is €200, then hosting and the domain are €55 a year. Prices are final; no tax is added."
+      content="A one-page site is €149 to set up, a multi-page site is €349, then hosting, domain, SSL, and care are €99 a year. Prices are final; no tax is added."
     />
     <meta
       property="og:image"
@@ -30,7 +30,7 @@
     <meta name="twitter:title" content="A small business website from GSPTeck" />
     <meta
       name="twitter:description"
-      content="A single-page site is €50 to set up, a multi-page site is €200, then hosting and the domain are €55 a year."
+      content="A one-page site is €149 to set up, a multi-page site is €349, then hosting, domain, SSL, and care are €99 a year."
     />
     <link
       rel="icon"
@@ -148,20 +148,23 @@
       li {
         font-size: 0.98rem;
       }
-      .steps {
+      .steps,
+      .packages {
         list-style: none;
         margin: 0;
         padding: 0;
         display: grid;
         gap: 14px;
       }
-      .steps li {
+      .steps li,
+      .packages li {
         background: var(--card-bg);
         border: 3px solid var(--border);
         border-radius: var(--radius);
         padding: 18px 18px 16px;
       }
-      .steps .num {
+      .steps .num,
+      .packages .num {
         display: block;
         font-size: 0.75rem;
         font-weight: 600;
@@ -170,14 +173,34 @@
         color: var(--muted);
         margin-bottom: 6px;
       }
-      .steps h3 {
+      .steps h3,
+      .packages h3 {
         margin: 0 0 6px;
         font-size: 1.05rem;
         letter-spacing: -0.02em;
       }
-      .steps p {
-        margin: 0;
+      .steps p,
+      .packages p {
+        margin: 0 0 10px;
         color: var(--textColor);
+      }
+      .packages p:last-child,
+      .steps p:last-child {
+        margin-bottom: 0;
+      }
+      .packages ul {
+        margin: 0;
+        padding-left: 1.15rem;
+      }
+      .packages li li {
+        background: none;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin: 0 0 6px;
+      }
+      .packages li li:last-child {
+        margin-bottom: 0;
       }
       .price-table {
         width: 100%;
@@ -292,7 +315,7 @@
             "@id": "https://gspteck.com/small-business-website#webpage",
             "url": "https://gspteck.com/small-business-website",
             "name": "A small business website from GSPTeck",
-            "description": "GSPTeck builds a small business website for you. A single-page site is €50 to set up, a multi-page site is €200, then hosting and the domain are €55 a year, all inclusive.",
+            "description": "GSPTeck builds a small business website for you. A one-page site is €149 to set up, a multi-page site is €349, then hosting, domain, SSL, and care are €99 a year, all inclusive.",
             "inLanguage": "en",
             "isPartOf": { "@id": "https://gspteck.com/#website" },
             "about": { "@id": "https://gspteck.com/small-business-website#service" }
@@ -311,30 +334,30 @@
             "offers": [
               {
                 "@type": "Offer",
-                "name": "Single-page website setup",
-                "price": "50.00",
+                "name": "One-page website setup",
+                "price": "149.00",
                 "priceCurrency": "EUR",
-                "description": "One-time setup fee for a single-page website. Prices are final; no tax is added."
+                "description": "One-time setup fee for a one-page, mobile-responsive website, including two revision rounds. Prices are final; no tax is added."
               },
               {
                 "@type": "Offer",
                 "name": "Multi-page website setup",
-                "price": "200.00",
+                "price": "349.00",
                 "priceCurrency": "EUR",
-                "description": "One-time setup fee for a multi-page website. Prices are final; no tax is added."
+                "description": "One-time setup fee for a multi-page website of up to five pages, mobile-responsive, including two revision rounds. Prices are final; no tax is added."
               },
               {
                 "@type": "Offer",
-                "name": "Hosting and domain, yearly",
-                "price": "55.00",
+                "name": "Hosting, domain, SSL, and care, yearly",
+                "price": "99.00",
                 "priceCurrency": "EUR",
                 "priceSpecification": {
                   "@type": "UnitPriceSpecification",
-                  "price": "55.00",
+                  "price": "99.00",
                   "priceCurrency": "EUR",
                   "unitText": "YEAR"
                 },
-                "description": "Yearly fee covering hosting and the domain, after setup. Prices are final; no tax is added."
+                "description": "Yearly fee covering hosting, the domain, SSL, and maintenance care, after setup. Prices are final; no tax is added."
               }
             ]
           },
@@ -347,7 +370,7 @@
                 "name": "How much does a small business website cost?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "With GSPTeck, a single-page website costs €50 to set up, and a multi-page website costs €200. After setup, hosting and the domain cost €55 per year. These prices are final; no tax is added."
+                  "text": "With GSPTeck, a one-page website costs €149 to set up, and a multi-page website costs €349. After setup, hosting, the domain, SSL, and care cost €99 per year. These prices are final; no tax is added."
                 }
               },
               {
@@ -355,7 +378,7 @@
                 "name": "How much does a small business website cost per month?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "GSPTeck bills the running cost once a year, not by the month: €55 per year for hosting and the domain, after the one-time setup fee of €50 for a single-page site or €200 for a multi-page site."
+                  "text": "GSPTeck bills the running cost once a year, not by the month: €99 per year for hosting, the domain, SSL, and care, after the one-time setup fee of €149 for a one-page site or €349 for a multi-page site."
                 }
               },
               {
@@ -363,7 +386,31 @@
                 "name": "How much does it cost to host a small business website?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "With this service, hosting and the domain are included in the €55 yearly fee. There is no separate hosting charge."
+                  "text": "With this service, hosting, the domain, SSL, and maintenance care are included in the €99 yearly fee. There is no separate hosting charge."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is included in a one-page website?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The one-page package is a single mobile-responsive page with your business details, a way to contact you, and the content you send. Setup includes two revision rounds on the private preview, then we put the site live."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is included in a multi-page website?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The multi-page package is up to five mobile-responsive pages, typically home, about, services, and contact, plus one more page if you need it. Setup includes two revision rounds on the private preview, then we put the site live."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does the €99 yearly care plan cover?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The €99 yearly fee covers hosting, the domain, the SSL certificate, and maintenance care: keeping the site online, renewing the domain and SSL, and small content updates such as hours, phone number, or a short text change."
                 }
               },
               {
@@ -435,9 +482,9 @@
       <h1>A small business website</h1>
       <p class="lede">
         GSPTeck builds a website for your small business, then puts it live.
-        A single-page site is €50 to set up. A multi-page site is €200. After
-        that, hosting and the domain are €55 a year. These prices are final;
-        no tax is added.
+        A one-page site is €149 to set up. A multi-page site is €349. After
+        that, hosting, the domain, SSL, and care are €99 a year. These prices
+        are final; no tax is added.
       </p>
 
       <section id="how-it-works" aria-labelledby="how-heading">
@@ -455,19 +502,69 @@
             <span class="num">Step 2</span>
             <h3>Review</h3>
             <p>
-              You read the preview and tell us what to change. Nothing goes
-              live until you are ready.
+              You read the preview and tell us what to change. Setup includes
+              two revision rounds. Nothing goes live until you are ready.
             </p>
           </li>
           <li>
             <span class="num">Step 3</span>
             <h3>Go live</h3>
             <p>
-              When you agree, we publish the site. The yearly fee covers
-              hosting and the domain.
+              When you agree, we publish the site on your domain, with SSL.
+              The yearly fee covers hosting, the domain, SSL, and care.
             </p>
           </li>
         </ol>
+      </section>
+
+      <section id="scope" aria-labelledby="scope-heading">
+        <h2 id="scope-heading">What each package includes</h2>
+        <ul class="packages">
+          <li>
+            <span class="num">One-page site · €149 setup</span>
+            <h3>One page, ready to share</h3>
+            <p>
+              A single mobile-responsive page for a small business that needs
+              one clear place online. We write it from the details you send,
+              put it on your domain, and hand it over live.
+            </p>
+            <ul>
+              <li>One page: who you are, what you offer, and how to reach you</li>
+              <li>Layout that works on a phone and on a computer</li>
+              <li>Two revision rounds on the private preview</li>
+              <li>Turnkey delivery: we build it, you review it, we publish it</li>
+            </ul>
+          </li>
+          <li>
+            <span class="num">Multi-page site · €349 setup</span>
+            <h3>Up to five pages</h3>
+            <p>
+              For a business that needs more than one page. Typical pages are
+              home, about, services, and contact, plus one more page if you
+              need it, such as a menu, gallery, or opening hours.
+            </p>
+            <ul>
+              <li>Up to five pages, with simple navigation between them</li>
+              <li>The same mobile-responsive layout and turnkey delivery</li>
+              <li>Two revision rounds on the private preview</li>
+              <li>A page beyond five, or a larger rewrite after go-live, is quoted separately</li>
+            </ul>
+          </li>
+          <li>
+            <span class="num">Yearly care · €99 a year</span>
+            <h3>Hosting, domain, SSL, and maintenance</h3>
+            <p>
+              After setup, both packages use the same yearly fee. It keeps
+              the site running so you do not have to manage hosting yourself.
+            </p>
+            <ul>
+              <li>Hosting for the live site</li>
+              <li>The domain, including renewal</li>
+              <li>SSL, so the site loads over HTTPS</li>
+              <li>Maintenance care: keeping the site online, and small content updates such as hours, a phone number, or a short text change</li>
+            </ul>
+          </li>
+        </ul>
       </section>
 
       <section id="pricing" aria-labelledby="pricing-heading">
@@ -482,20 +579,20 @@
           </thead>
           <tbody>
             <tr>
-              <th scope="row">Single-page website</th>
-              <td class="amt">€50</td>
-              <td class="amt">€55</td>
+              <th scope="row">One-page website</th>
+              <td class="amt">€149</td>
+              <td class="amt">€99</td>
             </tr>
             <tr>
               <th scope="row">Multi-page website</th>
-              <td class="amt">€200</td>
-              <td class="amt">€55</td>
+              <td class="amt">€349</td>
+              <td class="amt">€99</td>
             </tr>
           </tbody>
         </table>
         <p class="price-note">
-          The yearly fee covers hosting and the domain. Prices are final;
-          no tax is added.
+          The yearly fee covers hosting, the domain, SSL, and maintenance
+          care. Prices are final; no tax is added.
         </p>
       </section>
 
@@ -505,9 +602,10 @@
         <details open>
           <summary>How much does a small business website cost?</summary>
           <p>
-            With GSPTeck, a single-page website costs €50 to set up, and a
-            multi-page website costs €200. After setup, hosting and the
-            domain cost €55 per year. These prices are final; no tax is added.
+            With GSPTeck, a one-page website costs €149 to set up, and a
+            multi-page website costs €349. After setup, hosting, the
+            domain, SSL, and care cost €99 per year. These prices are final;
+            no tax is added.
           </p>
         </details>
 
@@ -515,8 +613,8 @@
           <summary>How much does a small business website cost per month?</summary>
           <p>
             GSPTeck bills the running cost once a year, not by the month:
-            €55 per year for hosting and the domain, after the one-time
-            setup fee of €50 for a single-page site or €200 for a
+            €99 per year for hosting, the domain, SSL, and care, after the
+            one-time setup fee of €149 for a one-page site or €349 for a
             multi-page site.
           </p>
         </details>
@@ -524,8 +622,39 @@
         <details>
           <summary>How much does it cost to host a small business website?</summary>
           <p>
-            With this service, hosting and the domain are included in the
-            €55 yearly fee. There is no separate hosting charge.
+            With this service, hosting, the domain, SSL, and maintenance
+            care are included in the €99 yearly fee. There is no separate
+            hosting charge.
+          </p>
+        </details>
+
+        <details>
+          <summary>What is included in a one-page website?</summary>
+          <p>
+            The one-page package is a single mobile-responsive page with
+            your business details, a way to contact you, and the content
+            you send. Setup includes two revision rounds on the private
+            preview, then we put the site live.
+          </p>
+        </details>
+
+        <details>
+          <summary>What is included in a multi-page website?</summary>
+          <p>
+            The multi-page package is up to five mobile-responsive pages,
+            typically home, about, services, and contact, plus one more
+            page if you need it. Setup includes two revision rounds on the
+            private preview, then we put the site live.
+          </p>
+        </details>
+
+        <details>
+          <summary>What does the €99 yearly care plan cover?</summary>
+          <p>
+            The €99 yearly fee covers hosting, the domain, the SSL
+            certificate, and maintenance care: keeping the site online,
+            renewing the domain and SSL, and small content updates such as
+            hours, phone number, or a short text change.
           </p>
         </details>
 
