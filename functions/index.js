@@ -33,6 +33,9 @@ function getBucket() {
 
 // === Secret stored via: firebase functions:secrets:set CONTENTENGINE_SECRET ===
 const contentengineSecret = defineSecret("CONTENTENGINE_SECRET");
+const stripeSecretKey = defineSecret("STRIPE_SECRET_KEY");
+const stripeWebhookSecret = defineSecret("STRIPE_WEBHOOK_SECRET");
+const { createWebsiteBillingApp } = require("./website-billing");
 
 // === Agent analytics (Scope Journeys-style AI-agent visit log; see agent-analytics.js) ===
 // Server-side only: counts every hit in a daily doc, keeps capped 30-day journeys for bots/agents.
@@ -1053,6 +1056,23 @@ exports.publishedSitemapXml = onRequest(
     const entries = await getPublishedSitemapEntries();
     res.status(200).send(buildSitemapXml(entries));
   }, AGENT_ANALYTICS)
+);
+
+// === 5. Small-business website Stripe Checkout, webhook, onboarding, billing portal ===
+const websiteBillingApp = createWebsiteBillingApp({
+  getDb: () => db,
+  getStripeSecret: () => stripeSecretKey.value(),
+  getWebhookSecret: () => stripeWebhookSecret.value(),
+});
+
+exports.websiteBilling = onRequest(
+  {
+    region: "us-central1",
+    secrets: [stripeSecretKey, stripeWebhookSecret],
+    cors: false,
+    maxInstances: 10,
+  },
+  websiteBillingApp
 );
 
 // Re-export all bot functions so they are discovered and deployed by Firebase

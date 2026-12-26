@@ -235,6 +235,54 @@
         color: var(--muted);
         font-size: 0.9rem;
       }
+      .checkout-grid {
+        display: grid;
+        gap: 14px;
+        margin: 22px 0 0;
+      }
+      .checkout-card {
+        background: var(--card-bg);
+        border: 3px solid var(--border);
+        border-radius: var(--radius);
+        padding: 18px 18px 16px;
+      }
+      .checkout-card h3 {
+        margin: 0 0 8px;
+        font-size: 1.05rem;
+        letter-spacing: -0.02em;
+      }
+      .checkout-card p {
+        margin: 0 0 14px;
+      }
+      .checkout-btn {
+        display: inline-block;
+        width: 100%;
+        appearance: none;
+        border: 3px solid var(--border);
+        border-radius: 10px;
+        background: var(--textColor);
+        color: var(--backgroundColor);
+        font: inherit;
+        font-weight: 600;
+        padding: 12px 14px;
+        cursor: pointer;
+      }
+      .checkout-btn:disabled {
+        opacity: 0.65;
+        cursor: wait;
+      }
+      .checkout-status {
+        min-height: 1.4em;
+        margin: 10px 0 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      .checkout-status.is-error {
+        color: #8a1f1f;
+      }
+      .secondary-contact {
+        margin: 16px 0 0;
+      }
       .faq details {
         background: var(--card-bg);
         border: 3px solid var(--border);
@@ -482,9 +530,10 @@
       <h1>A small business website</h1>
       <p class="lede">
         GSPTeck builds a website for your small business, then puts it live.
-        A one-page site is €149 to set up. A multi-page site is €349. After
-        that, hosting, the domain, SSL, and care are €99 a year. These prices
-        are final; no tax is added.
+        Pay today to start: a one-page site is €248 on the first payment
+        (€149 setup + €99 Year 1 hosting and care), a multi-page site is
+        €448 (€349 + €99). After that it is €99 a year. These prices are
+        final all-inclusive EUR totals; no tax is added.
       </p>
 
       <section id="how-it-works" aria-labelledby="how-heading">
@@ -492,18 +541,19 @@
         <ol class="steps">
           <li>
             <span class="num">Step 1</span>
-            <h3>Preview</h3>
+            <h3>Pay and send your brief</h3>
             <p>
-              We prepare a private preview of a website for your business,
-              so you can see the page before anything is public.
+              Choose a one-page or multi-page site, pay the first-year total,
+              then send the business details we need to start.
             </p>
           </li>
           <li>
             <span class="num">Step 2</span>
-            <h3>Review</h3>
+            <h3>Preview and review</h3>
             <p>
-              You read the preview and tell us what to change. Setup includes
-              two revision rounds. Nothing goes live until you are ready.
+              We prepare a private preview from your brief. You tell us what
+              to change. Setup includes two revision rounds. Nothing goes
+              live until you are ready.
             </p>
           </li>
           <li>
@@ -592,7 +642,47 @@
         </table>
         <p class="price-note">
           The yearly fee covers hosting, the domain, SSL, and maintenance
-          care. Prices are final; no tax is added.
+          care. Prices are final all-inclusive EUR totals; no tax is added.
+        </p>
+        <div class="checkout-grid">
+          <article class="checkout-card">
+            <h3>One-page site</h3>
+            <p>
+              First payment includes Year 1 hosting and care:
+              €149 + €99 = €248 today, then €99/yr.
+            </p>
+            <button
+              class="checkout-btn"
+              type="button"
+              data-plan="one-page"
+            >
+              Start One-Page (€248 today)
+            </button>
+            <p class="checkout-status" data-status-for="one-page" role="status"></p>
+          </article>
+          <article class="checkout-card">
+            <h3>Multi-page site</h3>
+            <p>
+              First payment includes Year 1 hosting and care:
+              €349 + €99 = €448 today, then €99/yr.
+            </p>
+            <button
+              class="checkout-btn"
+              type="button"
+              data-plan="multi-page"
+            >
+              Start Multi-Page (€448 today)
+            </button>
+            <p class="checkout-status" data-status-for="multi-page" role="status"></p>
+          </article>
+        </div>
+        <p class="secondary-contact">
+          Questions before you buy? Email
+          <a
+            href="mailto:themaker@gspteck.com"
+            onclick="return bm_report_conversion()"
+            >themaker@gspteck.com</a
+          >.
         </p>
       </section>
 
@@ -661,15 +751,16 @@
         <details>
           <summary>How to get a website for my small business?</summary>
           <p>
-            Write to
+            Use the checkout buttons on this page to start a one-page or
+            multi-page site. After payment you send a short brief, GSPTeck
+            prepares a private preview, you review it, and when you are
+            ready the site is put live. You can also write to
             <a
               href="mailto:themaker@gspteck.com"
               onclick="return bm_report_conversion()"
               >themaker@gspteck.com</a
-            >.
-            GSPTeck prepares a private preview of a website for your
-            business, you review it, and when you are ready the site is
-            put live.
+            >
+            if you have a question first.
           </p>
         </details>
 
@@ -693,7 +784,8 @@
             onclick="return bm_report_conversion()"
             >themaker@gspteck.com</a
           >
-          if you would like a preview or have a question about the service.
+          if you have a question before paying. Checkout is the fastest way
+          to start.
         </p>
       </section>
     </main>
@@ -710,5 +802,55 @@
         <a href="https://gspteck.com/sitemap">Sitemap</a>
       </nav>
     </footer>
+    <script>
+      (function () {
+        var buttons = document.querySelectorAll(".checkout-btn");
+        function setStatus(plan, message, isError) {
+          var el = document.querySelector('[data-status-for="' + plan + '"]');
+          if (!el) return;
+          el.textContent = message || "";
+          el.classList.toggle("is-error", Boolean(isError));
+        }
+        buttons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var plan = btn.getAttribute("data-plan");
+            buttons.forEach(function (other) {
+              other.disabled = true;
+            });
+            setStatus(plan, "Redirecting to secure checkout…", false);
+            fetch("/api/checkout", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ plan: plan }),
+            })
+              .then(function (res) {
+                return res.json().then(function (data) {
+                  return { ok: res.ok, data: data };
+                });
+              })
+              .then(function (result) {
+                if (!result.ok || !result.data || !result.data.url) {
+                  throw new Error(
+                    (result.data && result.data.error) || "Checkout could not start."
+                  );
+                }
+                window.location.href = result.data.url;
+              })
+              .catch(function (err) {
+                buttons.forEach(function (other) {
+                  other.disabled = false;
+                });
+                setStatus(
+                  plan,
+                  err && err.message
+                    ? err.message
+                    : "Checkout could not start. Please try again or email themaker@gspteck.com.",
+                  true
+                );
+              });
+          });
+        });
+      })();
+    </script>
   </body>
 </html>

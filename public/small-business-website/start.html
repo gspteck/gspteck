@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Start your GSPTeck website</title>
+    <meta
+      name="description"
+      content="Payment confirmation and kickoff brief for a GSPTeck small business website."
+    />
+    <meta name="author" content="giosaia" />
+    <meta name="theme-color" content="#1B1212" />
+    <link rel="canonical" href="https://gspteck.com/small-business-website/start" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://gspteck.com/assets/gspteck-high-resolution-logo.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --textColor: #1b1212;
+        --backgroundColor: #f7fff7;
+        --muted: #5c5555;
+        --card-bg: #ffffff;
+        --border: #1b1212;
+        --radius: 14px;
+        --max-width: 820px;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-weight: 400;
+        color: var(--textColor);
+        background-color: var(--backgroundColor);
+        line-height: 1.55;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+      a {
+        color: inherit;
+      }
+      header.site-header {
+        width: min(100% - 2.5rem, var(--max-width));
+        margin: 36px auto 0;
+        padding-bottom: 28px;
+        border-bottom: 3px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+      }
+      .brand img {
+        width: 48px;
+        height: 48px;
+        border: 2px solid var(--border);
+        border-radius: 10px;
+        background: #fff;
+      }
+      .brand-name {
+        font-weight: 600;
+        letter-spacing: -0.03em;
+        font-size: 1.15rem;
+      }
+      .site-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px 18px;
+        font-size: 0.9rem;
+      }
+      .site-nav a {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      main {
+        width: min(100% - 2.5rem, var(--max-width));
+        margin: 40px auto 0;
+      }
+      h1 {
+        margin: 0 0 16px;
+        font-size: clamp(2rem, 5vw, 3rem);
+        line-height: 1.08;
+        letter-spacing: -0.03em;
+        font-weight: 600;
+      }
+      .lede,
+      p,
+      li,
+      label,
+      .hint {
+        font-size: 0.98rem;
+      }
+      .card {
+        background: var(--card-bg);
+        border: 3px solid var(--border);
+        border-radius: var(--radius);
+        padding: 18px 18px 16px;
+        margin: 0 0 16px;
+      }
+      .card h2 {
+        margin: 0 0 10px;
+        font-size: 1.15rem;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      .error {
+        color: #8a1f1f;
+      }
+      form {
+        display: grid;
+        gap: 12px;
+      }
+      label {
+        display: grid;
+        gap: 6px;
+        font-weight: 600;
+      }
+      input,
+      textarea {
+        width: 100%;
+        font: inherit;
+        font-weight: 400;
+        color: inherit;
+        background: #fff;
+        border: 2px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+      }
+      textarea {
+        min-height: 96px;
+        resize: vertical;
+      }
+      .hint {
+        font-weight: 400;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+      button {
+        appearance: none;
+        border: 3px solid var(--border);
+        border-radius: 10px;
+        background: var(--textColor);
+        color: var(--backgroundColor);
+        font: inherit;
+        font-weight: 600;
+        padding: 12px 14px;
+        cursor: pointer;
+      }
+      button.secondary {
+        background: var(--card-bg);
+        color: var(--textColor);
+      }
+      button:disabled {
+        opacity: 0.65;
+        cursor: wait;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      #site-footer {
+        width: min(100% - 2.5rem, var(--max-width));
+        margin: 56px auto 40px;
+        padding-top: 28px;
+        border-top: 3px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      #creds {
+        margin: 0;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        font-size: 0.85rem;
+      }
+      .footer-links a {
+        color: var(--muted);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      @media only screen and (max-width: 480px) {
+        header.site-header,
+        main,
+        #site-footer {
+          width: min(100% - 1.5rem, var(--max-width));
+        }
+        header.site-header {
+          margin-top: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="https://gspteck.com/">
+        <img
+          src="https://gspteck.com/assets/gspteck-high-resolution-logo.png"
+          width="48"
+          height="48"
+          alt="GSPTeck studio logo"
+        />
+        <span class="brand-name">GSPTeck</span>
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="https://gspteck.com/">Home</a>
+        <a href="https://gspteck.com/small-business-website">Website service</a>
+        <a href="https://gspteck.com/blog">Blog</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Start your website</h1>
+      <p class="lede" id="page-lede">Checking your payment…</p>
+
+      <section class="card" id="status-card" hidden>
+        <h2 id="status-heading">Payment confirmed</h2>
+        <p id="status-copy"></p>
+        <div class="actions">
+          <button class="secondary" type="button" id="billing-btn">
+            Manage billing / invoices
+          </button>
+        </div>
+        <p class="muted" id="billing-status" role="status"></p>
+      </section>
+
+      <section class="card" id="form-card" hidden>
+        <h2>Two-minute kickoff brief</h2>
+        <p class="muted">
+          Tell us what to put on the site. We start from this brief.
+        </p>
+        <form id="onboarding-form">
+          <label>
+            Business name
+            <input name="businessName" required maxlength="120" autocomplete="organization" />
+          </label>
+          <label>
+            What the business does
+            <textarea name="businessDescription" required maxlength="2000"></textarea>
+          </label>
+          <label>
+            Preferred domain
+            <input name="preferredDomain" required maxlength="253" placeholder="yourbusiness.com" />
+          </label>
+          <label>
+            Email to put on the site
+            <input name="contactEmail" type="email" required maxlength="254" autocomplete="email" />
+          </label>
+          <label>
+            Phone to put on the site
+            <input name="contactPhone" maxlength="40" autocomplete="tel" />
+            <span class="hint">Optional</span>
+          </label>
+          <label>
+            Address to put on the site
+            <input name="contactAddress" maxlength="300" autocomplete="street-address" />
+            <span class="hint">Optional</span>
+          </label>
+          <label>
+            Brand colors
+            <input name="brandColors" maxlength="200" placeholder="e.g. cream, espresso brown" />
+            <span class="hint">Optional</span>
+          </label>
+          <label>
+            Logo link
+            <input name="logoUrl" type="url" maxlength="500" placeholder="https://" />
+            <span class="hint">Optional public URL</span>
+          </label>
+          <label>
+            Reference website
+            <input name="referenceSite" type="url" maxlength="500" placeholder="https://" />
+            <span class="hint">Optional site you like</span>
+          </label>
+          <label>
+            Extra notes
+            <textarea name="notes" maxlength="4000"></textarea>
+            <span class="hint">Optional</span>
+          </label>
+          <button type="submit" id="submit-btn">Send brief and start my site</button>
+          <p class="muted" id="form-status" role="status"></p>
+        </form>
+      </section>
+
+      <section class="card" id="done-card" hidden>
+        <h2>We've got your brief and are starting your site</h2>
+        <p>
+          Thank you. GSPTeck will use these details to prepare your private
+          preview. You can manage billing or download invoices anytime with
+          the button above.
+        </p>
+      </section>
+    </main>
+
+    <footer id="site-footer">
+      <p id="creds">built by giosaia.</p>
+      <nav class="footer-links" aria-label="Key pages">
+        <a href="https://gspteck.com/">Home</a>
+        <a href="https://gspteck.com/small-business-website">Website service</a>
+        <a href="https://gspteck.com/policy">Privacy Policy</a>
+      </nav>
+    </footer>
+
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var sessionId = (params.get("session_id") || "").trim();
+        var lede = document.getElementById("page-lede");
+        var statusCard = document.getElementById("status-card");
+        var statusCopy = document.getElementById("status-copy");
+        var formCard = document.getElementById("form-card");
+        var doneCard = document.getElementById("done-card");
+        var form = document.getElementById("onboarding-form");
+        var formStatus = document.getElementById("form-status");
+        var submitBtn = document.getElementById("submit-btn");
+        var billingBtn = document.getElementById("billing-btn");
+        var billingStatus = document.getElementById("billing-status");
+
+        function planLabel(plan) {
+          if (plan === "multi-page") return "Multi-page website";
+          if (plan === "one-page") return "One-page website";
+          return "Website";
+        }
+
+        function formatAmount(amountTotal, currency) {
+          if (typeof amountTotal !== "number") return "";
+          var value = (amountTotal / 100).toFixed(2).replace(/\.00$/, "");
+          var code = String(currency || "eur").toUpperCase();
+          if (code === "EUR") return "€" + value;
+          return value + " " + code;
+        }
+
+        function showError(message) {
+          lede.textContent = message;
+          lede.classList.add("error");
+        }
+
+        if (!sessionId) {
+          showError("This page needs a checkout session. Return to the website service page to start.");
+          return;
+        }
+
+        fetch("/api/checkout-session?session_id=" + encodeURIComponent(sessionId))
+          .then(function (res) {
+            return res.json().then(function (data) {
+              return { ok: res.ok, data: data };
+            });
+          })
+          .then(function (result) {
+            if (!result.ok) {
+              throw new Error(
+                (result.data && result.data.error) ||
+                  "We could not confirm this payment yet."
+              );
+            }
+            var data = result.data || {};
+            var amount = formatAmount(data.amountTotal, data.currency);
+            lede.textContent = "Payment received. Send the short brief below so we can start.";
+            statusCard.hidden = false;
+            statusCopy.textContent =
+              planLabel(data.plan) +
+              (amount ? " · " + amount + " paid" : " · paid") +
+              (data.customerEmail ? " · receipt sent to " + data.customerEmail : "");
+            if (data.customerEmail) {
+              form.contactEmail.value = data.customerEmail;
+            }
+            if (data.onboardingCompleted) {
+              doneCard.hidden = false;
+              lede.textContent = "Your brief is already with us.";
+            } else {
+              formCard.hidden = false;
+            }
+          })
+          .catch(function (err) {
+            showError(
+              err && err.message
+                ? err.message
+                : "We could not confirm this payment. If you were charged, email themaker@gspteck.com."
+            );
+          });
+
+        billingBtn.addEventListener("click", function () {
+          billingBtn.disabled = true;
+          billingStatus.textContent = "Opening billing portal…";
+          fetch("/api/billing-portal", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ session_id: sessionId }),
+          })
+            .then(function (res) {
+              return res.json().then(function (data) {
+                return { ok: res.ok, data: data };
+              });
+            })
+            .then(function (result) {
+              if (!result.ok || !result.data || !result.data.url) {
+                throw new Error(
+                  (result.data && result.data.error) || "Could not open billing portal."
+                );
+              }
+              window.location.href = result.data.url;
+            })
+            .catch(function (err) {
+              billingBtn.disabled = false;
+              billingStatus.textContent =
+                err && err.message ? err.message : "Could not open billing portal.";
+            });
+        });
+
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          submitBtn.disabled = true;
+          formStatus.textContent = "Sending your brief…";
+          var payload = {
+            session_id: sessionId,
+            businessName: form.businessName.value,
+            businessDescription: form.businessDescription.value,
+            preferredDomain: form.preferredDomain.value,
+            contactEmail: form.contactEmail.value,
+            contactPhone: form.contactPhone.value,
+            contactAddress: form.contactAddress.value,
+            brandColors: form.brandColors.value,
+            logoUrl: form.logoUrl.value,
+            referenceSite: form.referenceSite.value,
+            notes: form.notes.value,
+          };
+          fetch("/api/onboarding", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          })
+            .then(function (res) {
+              return res.json().then(function (data) {
+                return { ok: res.ok, data: data };
+              });
+            })
+            .then(function (result) {
+              if (!result.ok) {
+                throw new Error(
+                  (result.data && result.data.error) || "Could not save your brief."
+                );
+              }
+              formCard.hidden = true;
+              doneCard.hidden = false;
+              lede.textContent = "We've got your brief and are starting your site.";
+            })
+            .catch(function (err) {
+              submitBtn.disabled = false;
+              formStatus.textContent =
+                err && err.message ? err.message : "Could not save your brief.";
+            });
+        });
+      })();
+    </script>
+  </body>
+</html>

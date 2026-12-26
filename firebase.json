@@ -115,6 +115,31 @@
         "region": "us-central1"
       },
       {
+        "source": "/api/checkout",
+        "function": "websiteBilling",
+        "region": "us-central1"
+      },
+      {
+        "source": "/api/stripe-webhook",
+        "function": "websiteBilling",
+        "region": "us-central1"
+      },
+      {
+        "source": "/api/checkout-session",
+        "function": "websiteBilling",
+        "region": "us-central1"
+      },
+      {
+        "source": "/api/onboarding",
+        "function": "websiteBilling",
+        "region": "us-central1"
+      },
+      {
+        "source": "/api/billing-portal",
+        "function": "websiteBilling",
+        "region": "us-central1"
+      },
+      {
         "source": "/sitemap.xml",
         "function": "publishedSitemapXml",
         "region": "us-central1"
