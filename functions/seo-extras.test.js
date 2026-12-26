@@ -8,7 +8,7 @@ const {
   ensureImageCreatorInJsonLd,
   GSPTECK_IMAGE_CREATOR,
   GSPTECK_PUBLISHER,
-} = require("/workspace/content-engine-repos/gspteck/functions/seo-extras.js");
+} = require("./seo-extras");
 
 const CREATOR = {
   "@type": "Person",
