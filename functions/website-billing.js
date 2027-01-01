@@ -92,6 +92,7 @@ function buildCheckoutSessionParams({ plan, email, integrationIdentifier } = {})
 
   const params = {
     mode: "subscription",
+    adaptive_pricing: { enabled: false },
     line_items: [
       { price: PLANS[plan].setupPriceId, quantity: 1 },
       { price: YEARLY_PRICE_ID, quantity: 1 },
