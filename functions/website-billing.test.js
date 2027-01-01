@@ -408,3 +408,49 @@ test("HTTP checkout rejects invalid plans and webhook rejects bad signatures", a
     server.close();
   }
 });
+
+test("checkout keeps every website plan in EUR with Adaptive Pricing disabled", async () => {
+  const created = [];
+  const app = createWebsiteBillingApp({
+    getDb: () => memoryDb(),
+    getStripeSecret: () => "sk_test_unit_billing",
+    getWebhookSecret: () => "whsec_test_secret",
+    createStripeClient: () => ({
+      checkout: {
+        sessions: {
+          async create(params) {
+            created.push(params);
+            return { id: "cs_test_eur", url: "https://checkout.stripe.com/c/pay/cs_test_eur" };
+          },
+        },
+      },
+    }),
+  });
+  const expectedPrices = {
+    "one-page": "price_1UqrIVAIOij7YdjfzunPRIZc",
+    "multi-page": "price_1UqrIXAIOij7YdjfPhjRvVYr",
+  };
+  const { server, port } = await listen(app);
+  try {
+    for (const plan of Object.keys(expectedPrices)) {
+      const res = await request(port, {
+        method: "POST",
+        path: "/api/checkout",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ plan, currency: "usd" }),
+      });
+      assert.strictEqual(res.status, 200);
+    }
+    assert.strictEqual(created.length, 2);
+    Object.keys(expectedPrices).forEach((plan, i) => {
+      const params = created[i];
+      assert.deepStrictEqual(params.adaptive_pricing, { enabled: false });
+      assert.deepStrictEqual(params.line_items, [
+        { price: expectedPrices[plan], quantity: 1 },
+        { price: "price_1UqrIYAIOij7YdjfHt0X6La5", quantity: 1 },
+      ]);
+    });
+  } finally {
+    server.close();
+  }
+});
